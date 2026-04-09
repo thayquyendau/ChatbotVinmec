@@ -61,7 +61,7 @@ import { ref, onUpdated } from 'vue'
 import axios from 'axios'
 import { marked } from 'marked'
 
-const API_URL = 'http://localhost:8000/chat'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/chat'
 
 const query = ref('')
 const messages = ref([{
